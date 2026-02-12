@@ -1,0 +1,17 @@
+_schema-version: '3.1'
+ID: cicd-demo
+version: 1.0.0
+
+modules:
+  - name: cicd-demo-app
+    type: nodejs
+    path: .
+    requires:
+      - name: job-scheduling-service
+
+resources:
+  - name: job-scheduling-service
+    type: org.cloudfoundry.managed-service
+    parameters:
+      service: jobscheduler
+      service-plan: standard

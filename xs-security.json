@@ -1,0 +1,10 @@
+{
+  "xsappname": "cicd-demo-job-executor",
+  "scopes": [{
+    "name": "$XSAPPNAME.Jobs",
+    "description": "Job Scheduling Service Scope",
+    "grant-as-authority-to-apps": [
+      "$XSSERVICENAME(job-scheduling-service)"
+    ]
+  }]
+}
